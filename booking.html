@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeliKutz - Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✂️</span>
+        <span class="logo-text">Keli<span>Kutz</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html" class="active">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h1>Book Your Appointment</h1>
+      <p>Fill the form and we will confirm your slot on WhatsApp.</p>
+      <form id="bookingForm" novalidate>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required placeholder="e.g. Kelvin Naapaneh">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required placeholder="e.g. 055 123 4567">
+
+        <label for="service">Select Service:</label>
+        <select id="service" name="service" required>
+          <option value="">-- Select Service --</option>
+          <option value="Classic Fade">Classic Fade - GHS 80</option>
+          <option value="Full Haircut + Wash">Full Haircut + Wash - GHS 100</option>
+          <option value="Beard Trim">Beard Trim & Shape - GHS 50</option>
+          <option value="Full Package">Full Package - GHS 150</option>
+        </select>
+
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="barber">Preferred Barber (Optional):</label>
+        <select id="barber" name="barber">
+          <option value="Any">Any Available Barber</option>
+          <option value="Kelvin">Kelvin - Master Barber</option>
+          <option value="Prince">Prince - Fade Specialist</option>
+        </select>
+
+        <label for="notes">Extra Notes:</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="e.g. I want a low fade with lineup"></textarea>
+
+        <p id="formError" class="error"></p>
+        <p id="formSuccess" class="success"></p>
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KeliKutz Barbering Salon | Osu, Accra</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

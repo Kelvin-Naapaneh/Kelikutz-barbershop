@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeliKutz - Premium Barbering Salon in Accra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✂️</span>
+        <span class="logo-text">Keli<span>Kutz</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="booking.html">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Look Sharp. Feel Confident.</h1>
+      <p>Premium cuts, clean fades, beard trims & styling in the heart of Accra.</p>
+      <a href="booking.html" class="btn">Book Your Cut</a>
+      <p class="hero-note">Walk-ins Welcome • Open Mon - Sat, 8am - 9pm</p>
+    </section>
+
+    <section class="services-section">
+      <h2>Our Services & Prices</h2>
+      <div class="filter-buttons">
+        <button data-filter="all" class="filter-btn active">All</button>
+        <button data-filter="cut" class="filter-btn">Haircuts</button>
+        <button data-filter="beard" class="filter-btn">Beard & Extras</button>
+      </div>
+
+      <div class="services-grid">
+        <article class="card" data-category="cut">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600" alt="Barber giving a man a clean fade haircut">
+          <h3>Classic Fade</h3>
+          <p>GHS 80 — Low, mid or high fade with lineup.</p>
+        </article>
+        <article class="card" data-category="cut">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600" alt="Man getting his hair cut in a barber shop">
+          <h3>Full Haircut + Wash</h3>
+          <p>GHS 100 — Cut, wash, and styling.</p>
+        </article>
+        <article class="card" data-category="beard">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d985294?w=600" alt="Barber trimming a man's beard with clippers">
+          <h3>Beard Trim & Shape</h3>
+          <p>GHS 50 — Precise shape-up and hot towel finish.</p>
+        </article>
+        <article class="card" data-category="beard">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600" alt="Man with styled hair and trimmed beard after a haircut">
+          <h3>Full Package</h3>
+          <p>GHS 150 — Haircut + Beard + Facial + Dye.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Why KeliKutz?</h2>
+      <div class="about-flex">
+        <img src="https://images.unsplash.com/photo-1521490878406-447a1c9a6b9b?w=600" alt="Interior of KeliKutz barber shop with chairs and mirrors">
+        <div>
+          <p>At KeliKutz, we don't just cut hair — we craft confidence. Our barbers are trained, our tools are sterilized, and every client leaves looking fresh.</p>
+          <ul>
+            <li>✔ Experienced Barbers</li>
+            <li>✔ Clean & Comfortable Salon</li>
+            <li>✔ No Long Waiting — Book Online</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KeliKutz Barbering Salon | Osu, Accra | 055 123 4567</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeliKutz - Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✂️</span>
+        <span class="logo-text">Keli<span>Kutz</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="booking.html" class="active">Book Appointment</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h1>Book Your Appointment</h1>
+      <p>Fill the form and we will confirm your slot on WhatsApp.</p>
+      <form id="bookingForm" novalidate>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required placeholder="e.g. Kelvin Naapaneh">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required placeholder="e.g. 055 123 4567">
+
+        <label for="service">Select Service:</label>
+        <select id="service" name="service" required>
+          <option value="">-- Select Service --</option>
+          <option value="Classic Fade">Classic Fade - GHS 80</option>
+          <option value="Full Haircut + Wash">Full Haircut + Wash - GHS 100</option>
+          <option value="Beard Trim">Beard Trim & Shape - GHS 50</option>
+          <option value="Full Package">Full Package - GHS 150</option>
+        </select>
+
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="barber">Preferred Barber (Optional):</label>
+        <select id="barber" name="barber">
+          <option value="Any">Any Available Barber</option>
+          <option value="Kelvin">Kelvin - Master Barber</option>
+          <option value="Prince">Prince - Fade Specialist</option>
+        </select>
+
+        <label for="notes">Extra Notes:</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="e.g. I want a low fade with lineup"></textarea>
+
+        <p id="formError" class="error"></p>
+        <p id="formSuccess" class="success"></p>
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KeliKutz Barbering Salon | Osu, Accra</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
